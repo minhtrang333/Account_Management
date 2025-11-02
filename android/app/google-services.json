@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061002811994",
+    "project_id": "midterm-flutter-2fd4b",
+    "storage_bucket": "midterm-flutter-2fd4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061002811994:android:89cf7479b19cc0a774d663",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOkgRMNJdxHzwFEuudEyo9b1k3QtqwZDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
